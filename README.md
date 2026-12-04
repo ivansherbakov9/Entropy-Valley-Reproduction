@@ -1,6 +1,6 @@
 # Воспроизведение Entropy-Valley для диффузионного машинного перевода
 
-**Статья:** [Length-Adaptive Decoding for Masked Diffusion Machine Translation (Yan Zhan et al., EMNLP 2026)](https://aclanthology.org/2026.emnlp-main.623/)
+**Статья:** [Length-Adaptive Decoding for Masked Diffusion Machine Translation (Yan Zhan et al., EMNLP 2026)](https://arxiv.org/abs/2608.22274)
 
 ## Идея
 
