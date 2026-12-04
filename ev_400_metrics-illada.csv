@@ -1,0 +1,4 @@
+Method,sacreBLEU,chrF,Length MAE
+ratio,42.824,37.499,2.782
+ev,45.504,40.157,2.175
+oracle,46.772,42.517,0.0
